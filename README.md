@@ -2,6 +2,13 @@
 
 An end-to-end **Network Observability Platform** built for real-time **telemetry collection**, **health & performance monitoring**, **Prometheus alerting & dashboards**, and **automated Root Cause Analysis (RCA)** for diagnosing system bottlenecks and cascading failures.
 
+### Live Deployment
+- **Live Dashboard (Vercel):** https://networkobservabilityplatfrom.vercel.app/
+- **Backend API (Render):** https://network-observability-platfrom.onrender.com
+- **Interactive API Docs (Swagger):** https://network-observability-platfrom.onrender.com/docs
+- **Prometheus `/metrics` Endpoint:** https://network-observability-platfrom.onrender.com/metrics
+- **Health Check:** https://network-observability-platfrom.onrender.com/api/health
+
 ---
 
 ## Key Capabilities
